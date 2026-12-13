@@ -54,14 +54,13 @@ tracing, and CI/CD that keep them reliable.
 ## Claude Code Tooling
 
 - 🏭 **Software Factory** —
-  A Claude Code plugin designed to take a GitHub issue to a pull request through
-  isolated, short-lived agent steps. Agents do the work, scripts enforce the
-  rules, and only a human can merge.
-  - **Built:** issue intake with risk rating, spec writing, a builder agent
-    working in its own git worktree, a gate that runs the repo's own checks,
-    and a live read-only dashboard.
-  - **Next:** the first full end-to-end run, then every step in its own
-    Kubernetes pod, automated reviews, and a final approver agent.
+  A Claude Code plugin that carries a GitHub issue through intake, spec, build,
+  and checks to a draft pull request. Each step is a short-lived agent working
+  in an isolated git worktree. Intake rates the risk, a builder agent writes the
+  code, and a gate runs the repo's own checks, sending failures back to the
+  builder. Scripts enforce every transition, a live dashboard shows each step,
+  and merging is always left to a human.
+  *Claude Code · Python · Docker · GitHub CLI*
 - 🧰 **claude-skills** *(private repo)* —
   My personal Claude Code plugin of skills and hooks. A hook tracks context
   usage and, past a set threshold, triggers a skill that writes a handover
