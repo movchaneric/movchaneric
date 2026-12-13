@@ -1,8 +1,9 @@
 ## Hi, I'm Eric 👋
 
 Software Engineer with a B.Sc. in Computer Science, based in Tel Aviv 🇮🇱,
-building AI agent systems — LangChain / LangGraph agents, RAG pipelines, and
-the backend infrastructure around them.
+building LLM applications end to end in TypeScript: LangGraph workflows with
+human-in-the-loop review, RAG agents with cited answers, and the evals,
+tracing, and CI/CD that keep them reliable.
 
 ---
 
@@ -20,6 +21,9 @@ the backend infrastructure around them.
 ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
@@ -28,17 +32,24 @@ the backend infrastructure around them.
 
 ## AI Projects
 
-- 🔎 **[Langchain-search-tool](https://github.com/movchaneric/Langchain-search-tool)** —
-  LangChain agent (Express backend + Next.js client) with two pipelines side
-  by side: a routed web/direct **search** pipeline and an in-memory **Light
-  RAG** knowledge base for ingesting text and asking grounded questions
-  against it. Full OpenAPI docs, Excalidraw flow diagrams.
-- 🧠 **[langgraph_agent](https://github.com/movchaneric/langgraph_agent)** 🚧 *in progress* —
-  Agent backend built on LangGraph + LangChain + OpenAI, with a Next.js
-  client. Early-stage scaffold for a graph-based agent workflow.
-- 📄 **[policy_agent_vecdb](https://github.com/movchaneric/policy_agent_vecdb)** 🚧 *in progress* —
-  Vector-DB-backed policy analysis agent with an Express backend and Next.js
-  client. Early-stage scaffold.
+- 📝 **[Resume AI](https://github.com/movchaneric/resumeai)** —
+  Tailors a CV to a specific job description without inventing facts. A
+  LangGraph workflow extracts, scores, tailors, and fact-checks each change,
+  pausing for the user to answer questions and review the edits. Postgres
+  checkpoints let runs resume after a crash, progress streams live over SSE,
+  and the result exports as a one-page PDF or DOCX.
+  *LangGraph · OpenAI · Express · Prisma · React*
+- 📄 **[Policy Agent](https://github.com/movchaneric/policy_agent_vecdb)** —
+  RAG chat agent over your own documents, with expandable citations. It decides
+  per message whether to search the knowledge base, and keeps conversation
+  memory server-side. Includes faithfulness evals on Phoenix traces and
+  GitHub Actions deploys to Render and Cloudflare Workers.
+  *LangChain · MongoDB Atlas Vector Search · Express · Next.js*
+- 🔎 **[Search Tool + Light RAG](https://github.com/movchaneric/Langchain-search-tool)** —
+  Two pipelines side by side: a router that answers directly or searches the
+  web and cites its sources, and an in-memory RAG knowledge base for grounded
+  questions. OpenAPI docs and flow diagrams included.
+  *LangChain · Tavily · Express · Next.js*
 
 ---
 
@@ -46,7 +57,7 @@ the backend infrastructure around them.
 
 - 💻 ![Software Engineer](https://img.shields.io/badge/Software_Engineer-Full_Stack_%26_Backend-4285F4?style=flat&logo=googlechrome&logoColor=white) — building backend systems, distributed messaging, and full-stack apps
 - 🎓 ![B.Sc. Computer Science](https://img.shields.io/badge/B.Sc.-Computer_Science-B3A369?style=flat&logo=googlescholar&logoColor=white)
-- 🤖 ![AI](https://img.shields.io/badge/Building-AI_Agent_Systems-10A37F?style=flat&logo=openai&logoColor=white) — LangChain, LangGraph, and RAG pipelines
+- 🤖 ![AI](https://img.shields.io/badge/Building-AI_Agent_Systems-10A37F?style=flat&logo=openai&logoColor=white) — LangGraph workflows, RAG agents, evals, and tracing
 
 ---
 
