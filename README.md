@@ -53,7 +53,7 @@ tracing, and CI/CD that keep them reliable.
 
 ## Claude Code Tooling
 
-- 🏭 **Software Factory** 🚧 *building now* —
+- 🏭 **Software Factory** —
   A Claude Code plugin designed to take a GitHub issue to a pull request through
   isolated, short-lived agent steps. Agents do the work, scripts enforce the
   rules, and only a human can merge.
