@@ -51,6 +51,22 @@ tracing, and CI/CD that keep them reliable.
   questions. OpenAPI docs and flow diagrams included.
   *LangChain · Tavily · Express · Next.js*
 
+## Claude Code Tooling
+
+- 🏭 **Software Factory** 🚧 *building now* —
+  A Claude Code plugin designed to take a GitHub issue to a pull request through
+  isolated, short-lived agent steps. Agents do the work, scripts enforce the
+  rules, and only a human can merge.
+  - **Built:** issue intake with risk rating, spec writing, a builder agent
+    working in its own git worktree, a gate that runs the repo's own checks,
+    and a live read-only dashboard.
+  - **Next:** the first full end-to-end run, then every step in its own
+    Kubernetes pod, automated reviews, and a final approver agent.
+- 🧰 **claude-skills** *(private repo)* —
+  My personal Claude Code plugin of skills and hooks. A hook tracks context
+  usage and, past a set threshold, triggers a skill that writes a handover
+  file, so a fresh session can pick up where the last one stopped.
+
 ---
 
 ## What I'm Doing
